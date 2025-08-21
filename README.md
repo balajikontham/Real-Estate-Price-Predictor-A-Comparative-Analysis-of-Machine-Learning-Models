@@ -1,0 +1,2 @@
+# Real-Estate-Price-Predictor-A-Comparative-Analysis-of-Machine-Learning-Models
+An intelligent housing price prediction system that leverages 12+ machine learning models to provide accurate real estate valuations. The web-based application allows users to input property features and instantly receive price estimates from multiple regression algorithms, complete with performance comparisons to ensure reliable predictions
